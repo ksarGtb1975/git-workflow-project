@@ -1,2 +1,5 @@
 This is first feature file.
 Adding more content to feature1.
+Another improvement to feature1.
+Tamporary change not staged.
+Unstaged chandge for testing.
